@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Purcell factor and strong-coupling calculator"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Alagappan"
+      given-names: "G."
+    - family-names: "Krivitsky"
+      given-names: "L. A."
+    - family-names: "Png"
+      given-names: "C. E."
+  title: "Purcell Enhancement of Light Emission in Nanodiamond Using a Trenched Nanobeam Cavity"
+  journal: "J. Opt."
+  volume: 22
+  start: "025401"
+  year: 2020
+  doi: "10.1088/2040-8986/ab66cd"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Krivitsky"
+        given-names: "L. A."
+      - family-names: "Png"
+        given-names: "C. E."
+    title: "Diamond in a Nano-pocket – A New Route to Strong Purcell Effect"
+    journal: "ACS Omega"
+    volume: 3
+    start: "4733"
+    year: 2018
+    doi: "10.1021/acsomega.8b00139"
